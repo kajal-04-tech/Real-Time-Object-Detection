@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.agents/
+*.mp4
+.DS_Store
+.claude/
